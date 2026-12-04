@@ -53,6 +53,16 @@ All release artifacts hosted in this repository can be fetched directly via GitH
 
 ---
 
+## 🌐 Official Community & TCDB / 官方社区与游戏库
+
+- **TitanCore 玩家社区**: [https://www.modvips.com/](https://www.modvips.com/)
+- **TCDB Steam 游戏数据库**: [https://www.modvips.com/tcdb](https://www.modvips.com/tcdb)
+- **Steam 实时史低榜**: [https://www.modvips.com/tcdb/topic/deals](https://www.modvips.com/tcdb/topic/deals)
+- **Steam & Epic 喜加一汇总**: [https://www.modvips.com/tcdb/topic/freebies](https://www.modvips.com/tcdb/topic/freebies)
+- **客户端官网**: [https://tc.modvips.com/](https://tc.modvips.com/)
+
+---
+
 ## 📄 License
 
 Distributed under the [MIT License](./LICENSE). Copyright &copy; 2026 TitanCore Project.
